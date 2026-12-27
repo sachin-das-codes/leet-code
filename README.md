@@ -30,4 +30,16 @@
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/sachin-das-codes/leet-code/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sachin-das-codes/leet-code/tree/master/0350-intersection-of-two-arrays-ii) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/sachin-das-codes/leet-code/tree/master/3894-traffic-signal-color) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/sachin-das-codes/leet-code/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/sachin-das-codes/leet-code/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
